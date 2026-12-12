@@ -16,7 +16,7 @@ Create Django Admin project.
 Create a New App under the Django Admin project.
 
 ### Step 4:
-Add the Bootstrap CDN link inside the ```<head>``` section.
+Add the Bootstrap CDN link inside the <head> section.
 
 ### Step 5:
 Insert a table element with Bootstrap table classes.
@@ -199,10 +199,10 @@ Publish the website in the LocalHost.
 </body>
 </html>
 ```
-```
 
 ## OUTPUT:
-<img width="1900" height="1020" alt="camu_my_weekly_timetable" src="https://github.com/user-attachments/assets/0b5b403e-ea1c-4156-8be6-ee928846b6a2" />
+<img width="1344" height="756" alt="screenshot" src="https://github.com/user-attachments/assets/47d081e6-16c9-4a41-b5ef-dfada58e0c9d" />
+
 
 
 ## RESULT:
